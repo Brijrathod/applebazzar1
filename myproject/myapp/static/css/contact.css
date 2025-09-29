@@ -1,0 +1,438 @@
+/* 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Bahnschrift;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  max-width: 850px;
+  width: 80%;
+  margin: auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+
+/* Left Side 
+.left-side {
+  flex: 1;
+  background-color: #1e90ff;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  border-radius: 100px 10px;
+}
+
+.loc,
+.phon,
+.clok {
+  width: 25px;
+  height: 33px;
+  margin-right: 13px;
+  margin-bottom: 10px;
+}
+
+.loc-info,
+.phon-info,
+.clok-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+/* Right Side 
+.right-side {
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right-side h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.2em;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid black;
+  border-radius: 6px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1em;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ✅ Responsive Part 
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-side {
+    border-radius: 8px 8px 0 0;
+    padding: 20px;
+    align-items: flex-start;
+  }
+
+  .right-side {
+    padding: 20px;
+  }
+
+  .loc-info,
+  .phon-info,
+  .clok-info {
+    margin-left: 0;
+    justify-content: flex-start;
+  }
+} */
+
+/* ................................................................. */
+/* .contact-page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Bahnschrift;
+}
+
+.contact-page .container {
+  display: flex;
+  flex-direction: row;
+  max-width: 850px;
+  width: 80%;
+  margin: auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Left Side 
+.contact-page .left-side {
+  flex: 1;
+  background-color: #1e90ff;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  border-radius: 100px 10px;
+}
+
+.contact-page .loc,
+.contact-page .phon,
+.contact-page .clok {
+  width: 25px;
+  height: 33px;
+  margin-right: 13px;
+  margin-bottom: 10px;
+}
+
+.contact-page .loc-info,
+.contact-page .phon-info,
+.contact-page .clok-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+/* Right Side 
+.contact-page .right-side {
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-page .right-side h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+.contact-page .form-group {
+  margin-bottom: 20px;
+}
+
+.contact-page label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.contact-page input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid black;
+  border-radius: 6px;
+}
+
+.contact-page .submit-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1em;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-page .submit-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ✅ Responsive Part 
+@media (max-width: 768px) {
+  .contact-page .container {
+    flex-direction: column;
+  }
+
+  .contact-page .left-side {
+    border-radius: 8px 8px 0 0;
+    padding: 20px;
+    align-items: flex-start;
+  }
+
+  .contact-page .right-side {
+    padding: 20px;
+  }
+
+  .contact-page .loc-info,
+  .contact-page .phon-info,
+  .contact-page .clok-info {
+    margin-left: 0;
+    justify-content: flex-start;
+  }
+} */
+
+/* .............................................................. */
+/* Contact Page Base */
+.contact-page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Bahnschrift;
+  opacity: 0;
+  animation: fadePage 1s ease forwards;
+}
+
+@keyframes fadePage {
+  to { opacity: 1; }
+}
+
+/* Container */
+.contact-page .container {
+  display: flex;
+  flex-direction: row;
+  max-width: 850px;
+  width: 80%;
+  margin: auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 0.8s ease forwards 0.4s;
+}
+
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Left Side - design same */
+.contact-page .left-side {
+  flex: 1;
+  background-color: #1e90ff;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  border-radius: 100px 10px;
+
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideLeft 0.8s ease forwards 0.3s;
+}
+
+@keyframes slideLeft {
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Right Side */
+.contact-page .right-side {
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;
+  transform: translateX(50px);
+  animation: slideRight 0.8s ease forwards 0.6s;
+}
+
+@keyframes slideRight {
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Right-side header */
+.contact-page .right-side h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+  color: #333;
+}
+
+/* Form Fields */
+.contact-page .form-group {
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.8s ease forwards;
+}
+.contact-page .form-group:nth-child(1) { animation-delay: 0.8s; }
+.contact-page .form-group:nth-child(2) { animation-delay: 1s; }
+.contact-page .form-group:nth-child(3) { animation-delay: 1.2s; }
+
+.contact-page label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.contact-page input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid black;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.contact-page input:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 6px rgba(30,144,255,0.5);
+  outline: none;
+}
+
+/* Submit Button */
+.contact-page .submit-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1em;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards 1.4s;
+}
+
+.contact-page .submit-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  background-color: #0056b3;
+}
+
+/* Icons */
+.contact-page .loc,
+.contact-page .phon,
+.contact-page .clok {
+  width: 25px;
+  height: 33px;
+  margin-right: 13px;
+}
+
+.contact-page .loc-info,
+.contact-page .phon-info,
+.contact-page .clok-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 10px;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+.contact-page .loc-info:hover,
+.contact-page .phon-info:hover,
+.contact-page .clok-info:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-page .container {
+    flex-direction: column;
+  }
+
+  .contact-page .left-side {
+    border-radius: 8px 8px 0 0;
+    padding: 20px;
+    align-items: flex-start;
+  }
+
+  .contact-page .right-side {
+    padding: 20px;
+  }
+}
+

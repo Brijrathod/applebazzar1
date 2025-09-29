@@ -1,0 +1,71 @@
+{% load static %}
+{% include "header.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+{% if messages %}
+  {% for message in messages %}
+    <script>
+      alert("{{message}}")
+    </script>
+  {% endfor %}
+  {% endif %}
+</head>
+<body>
+      <!-- shop-section -->
+    <div class="shop-section">
+        <div class="box1 box">
+            <a href="{% url 'iphone' %}">
+                <div class="box-image">
+                    <img class="box-image" src="{% static 'image/iphone.png' %}">
+                </div>
+            </a>
+                <div class="text">
+                    <h2 class="text">iPhone</h2>
+                </div>
+        </div>
+
+        <div class="box2 box">
+            <a href="{% url 'watch' %}">
+                <div class="box-image">
+                    <img class="box-image" src="{% static 'image/watch-Photoroom.png' %}">
+                </div>
+            </a>
+                <div class="text">
+                    <h2 class="text">Apple Watch</h2>
+                </div>
+        </div>
+    </div>
+
+    <!--Text-section-->
+    <div class="phone-text">
+        <b style="color:#f94449">The latest.</b> <b style="color: #4E4B51">Take a look At What's New Right Now.</b>
+    </div>
+    
+    <!-- phone-section -->
+     
+    <div class="phone-section">
+        {% for c in product %}
+        <div class="phone1 phon">
+               
+            <h2>{{c.2}}</h2>
+                <div class="image">
+                    <img class="image" src="{{c.8}}">
+                        <div class="detail">
+                            <span>{{c.2}} Ram: {{c.3}}GB<br>Storage: {{c.4}}GB Color: {{c.5}} <br><b>₹: {{c.6}}</b></span>
+                        </div>
+                </div>
+                    <div>
+                        <a href="{% url 'product' c.0 %}"><button class="buy-btn">Buy</button></a>    
+                    </div>
+        
+        </div>
+        {% endfor %}
+
+    {% include "footer.html" %}
+</body>
+</html>

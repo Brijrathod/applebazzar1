@@ -1,0 +1,372 @@
+/* body {
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+    font-family: Bahnschrift;
+    
+
+}
+
+/* ---------- Shop Section ---------- 
+.shop-section {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    gap: 50px;
+}
+
+.box {
+    border-radius: 18px;
+    height: auto;
+    width: 250px;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+}
+.box:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.box-image img {
+    height: 150px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.text {
+    font-size: 20px;
+    color: #30343F;
+    margin-top: 10px;
+}
+
+/* ---------- Text Below Shop Section ---------- 
+.phone-text {
+    font-size: 28px;
+    margin-top: 50px;
+    margin-left: 30px;
+    color: #30343F;
+     /* #4E4B51 
+}
+
+/* ---------- Phone Section ---------- 
+.phone-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 120px;
+    margin: 50px 20px;
+}
+
+.phon {
+    border-radius: 18px;
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+.phon:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.image img {
+     width: 180px;
+    height: 220px;
+    object-fit: contain;
+}
+
+.detail {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.buy-btn {
+    margin-top: 15px;
+    padding: 8px 18px;
+    font-size: 16px;
+    border-radius: 8px;
+    background-color: #1e90ff;
+     /* #1e90ff 
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* ---------- Watch Section ---------- 
+.watch-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 120px;
+    margin: 50px 20px;
+}
+
+.watch {
+    border-radius: 18px;
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+.watch:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+h2 {
+    font-size: 1.4em;
+    margin: 5px 0;
+}
+
+
+
+p {
+    margin: 5px 0;
+}
+span{
+    color:#30343f;
+    font-weight: 500;
+}
+
+/* ---------- Responsive ---------- 
+@media (max-width: 768px) {
+    .phone-text {
+        font-size: 20px;
+        margin: 30px 15px;
+        text-align: center;
+    }
+
+    .shop-section, .phone-section, .watch-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box, .phon, .watch {
+        width: 80%;
+    }
+
+    .buy-btn {
+        width: 100%;
+        margin: 15px 0 0;
+    }
+} */
+
+/* ................................................................ */
+body {
+    background: linear-gradient(135deg, #f9f9f9, #ececec);
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Bahnschrift, sans-serif;
+    animation: fadeIn 1s ease-in-out;
+    color: #30343F;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+    50% { box-shadow: 0 0 20px rgba(30,144,255,0.8); }
+    100% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+}
+
+/* ---------- Shop Section ---------- */
+.shop-section {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    gap: 50px;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.box {
+    border-radius: 20px;
+    width: 250px;
+    padding: 25px;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    animation: scaleUp 0.8s ease-in-out;
+}
+.box:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    background: rgba(255,255,255,0.9);
+}
+
+.box-image img {
+    height: 160px;
+    width: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+.box:hover .box-image img {
+    transform: scale(1.12) rotate(2deg);
+}
+
+.text {
+    font-size: 22px;
+    font-weight: 600;
+    color: #30343F;
+    margin-top: 12px;
+    transition: color 0.3s ease;
+}
+.box:hover .text {
+    color: #0071e3;
+}
+
+/* ---------- Text Below Shop Section ---------- */
+.phone-text {
+    font-size: 30px;
+    margin-top: 60px;
+    margin-left: 30px;
+    font-weight: 600;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* ---------- Phone Section ---------- */
+.phone-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+    margin: 60px 20px;
+    animation: fadeIn 1.8s ease-in-out;
+}
+
+.phon {
+    border-radius: 20px;
+    width: 300px;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    animation: scaleUp 1s ease-in-out;
+}
+.phon:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  background: rgba(255,255,255,0.9);
+}
+
+.image img {
+    width: 190px;
+    height: 230px;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+.phon:hover .image img {
+    transform: scale(1.1) rotate(-2deg);
+}
+
+.detail {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    animation: fadeIn 5s ease-in-out;
+}
+
+/* ---------- Buttons ---------- */
+.buy-btn {
+    margin-top: 18px;
+    padding: 12px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #1e90ff, #0071e3);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+.buy-btn:hover {
+    background: linear-gradient(135deg, #0071e3, #1e90ff);
+    transform: scale(1.08);
+    animation: glow 1.5s infinite ease-in-out;
+}
+
+/* ---------- Watch Section ---------- */
+.watch-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+    margin: 60px 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.watch {
+    border-radius: 20px;
+    width: 300px;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    animation: scaleUp 1.2s ease-in-out;
+}
+.watch:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  background: rgba(255,255,255,0.9);
+}
+
+h2 {
+    font-size: 1.5em;
+    margin: 8px 0;
+    transition: color 0.3s ease;
+}
+.phon:hover h2, .watch:hover h2 {
+    color: #0071e3;
+}
+
+span {
+    color:#30343f;
+    font-weight: 500;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+    .phone-text {
+        font-size: 22px;
+        margin: 30px 15px;
+        text-align: center;
+    }
+
+    .shop-section, .phone-section, .watch-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .box, .phon, .watch {
+        width: 85%;
+    }
+
+    .buy-btn {
+        width: 100%;
+        margin: 18px 0 0;
+    }
+}

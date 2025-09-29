@@ -1,0 +1,218 @@
+/* *{
+  font-family: Bahnschrift;
+}
+.table-heading {
+  text-align: center;
+  font-size: 28px;
+  color: #1c1c1e;
+  font-weight: 600;
+  margin: 40px 0 20px 0;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  padding: 0 20px;
+  margin-bottom: 60px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: #000;
+  color: #fff;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+td img {
+  max-width: 50px;
+  height: auto;
+  border-radius: 4px;
+}
+
+
+
+@media (max-width: 768px) {
+  th, td {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .table-heading {
+    font-size: 22px;
+  }
+}
+
+
+/* Buttons inside table 
+.btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.btn.update {
+  background-color: #0071e3;
+}
+
+.btn.update:hover {
+  background-color: #005bb5;
+}
+
+.btn.delete {
+  background-color: #dc3545;
+}
+
+.btn.delete:hover {
+  background-color: #a71d2a;
+}
+
+@media (max-width: 768px) {
+  th, td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .table-heading {
+    font-size: 22px;
+  }
+}
+ */
+/* ................................................................ */
+* { font-family: Bahnschrift; }
+
+/* Table Heading */
+.table-heading {
+    text-align: center;
+    font-size: 28px;
+    color: #1c1c1e;
+    font-weight: 600;
+    margin: 40px 0 20px 0;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+/* Radio Buttons */
+.filter-options {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.filter-options label {
+    margin: 0 20px;
+    font-size: 18px; /* mota text */
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filter-options input[type="radio"] {
+    margin-right: 6px;
+    transform: scale(1.2); /* slightly bigger radio */
+    cursor: pointer;
+}
+
+/* Search Box */
+.search-container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#searchInput {
+    padding: 8px 12px;
+    width: 250px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+#searchBtn {
+    padding: 8px 16px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    background-color: #0071e3;
+    color: white;
+    cursor: pointer;
+}
+
+#searchBtn:hover {
+    background-color: #005bb5;
+}
+
+/* Table */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    padding: 0 20px;
+    margin-bottom: 60px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+thead {
+    background-color: #000;
+    color: #fff;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+td img {
+    max-width: 50px;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Buttons */
+.btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.btn.update { background-color: #0071e3; }
+.btn.update:hover { background-color: #005bb5; }
+.btn.delete { background-color: #dc3545; }
+.btn.delete:hover { background-color: #a71d2a; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    th, td { font-size: 14px; padding: 10px; }
+    .table-heading { font-size: 22px; }
+    .filter-options label { font-size: 16px; margin: 0 10px; }
+    #searchInput { width: 180px; }
+}

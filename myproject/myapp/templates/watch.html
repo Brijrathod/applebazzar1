@@ -1,0 +1,50 @@
+{% load static %}
+{% include "header.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Watch</title>
+  <link rel="stylesheet" href="{% static 'css/watch.css' %}">
+</head>
+<body>
+
+    <div class="phone-text">
+                        <b style="color:black">All models.</b> <b style="color: #4E4B51">Take your pick.</b>
+    </div>
+
+  <section class="watch-section">
+    {% for c in watch %}
+    <div class="watch-card">
+     
+      <h2>Apple {{c.2}}</h2>
+        <div class="image">
+          <img src="{{c.8}}" alt="Watch 1" />
+            <div class="details" >
+              <p class="detail">Apple {{c.2}}<br><b>₹{{c.6}}</b></p>
+            </div>
+         </div>
+      <a href="{% url 'product' c.0 %}"><button class="buy-btn">Buy</button></a>
+    </div>
+
+    <!-- <div class="watch-card">
+     
+      <h2>Apple Watch Ultra 2</h2>
+      <img src="{% static 'image/watch2 home.png' %}" alt="Watch 2" />
+      <p class="detail">Apple Watch Ultra 2<br><b>₹89,900</b></p>
+      <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="watch-card">
+      
+      <h2>Apple Watch SE</h2>
+      <img src="{% static 'image/watch3 home.png' %}" alt="Watch 3" />
+      <p class="detail">Apple Watch SE<br><b>₹24,900</b></p>
+      <button class="buy-btn">Buy</button>
+    </div> -->
+    {% endfor %}
+  </section>
+{% include "footer.html" %}
+</body>
+</html>

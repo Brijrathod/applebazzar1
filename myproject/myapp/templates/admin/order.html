@@ -1,0 +1,61 @@
+{% load static %}
+{% include "admin/admin.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactInfo</title>
+    <link rel="stylesheet" href="{% static 'css/order.css' %}">
+<!-- {% if messages %}
+{% for message in messages %}
+<script>
+  alert("{{message}}")
+</script>
+{% endfor %}
+{% endif %} -->
+  </head>
+<body>
+         <!-- Contact-Table -->
+    <h2 class="table-heading">All Order</h2>
+
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>P-ID</th>
+        <th>P-TYPE</th>
+        <th>P-NAME</th>
+        <th>RAM-SIZE</th>
+        <th>STORAGE</th>
+        <th>COLOR</th>
+        <th>PRICE</th>
+        <th>IMAGE</th>
+        <th>USERNAME</th>
+        <th>ADDRESS</th>
+        
+    </tr>
+   
+    <tbody>
+      {% for c in data %}
+      <tr>
+        <td>{{c.0}}</td>
+        <td>{{c.1}}</td>
+        <td>{{c.2}}</td>
+        <td>{{c.3}}</td>
+        <td>{{c.4}}GB</td>
+        <td>{{c.5}}GB</td>
+        <td>{{c.6}}</td>
+        <td>{{c.7}}</td>
+        <td><img src="{{c.8}}"></td>
+        <td>{{c.9}}</td>
+        <td><a href="{% url 'ordaddres' c.9 %}"><button class="btn update">Address</button></a></td>
+        
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

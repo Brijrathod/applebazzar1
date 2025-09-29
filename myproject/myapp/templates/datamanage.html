@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactInfo</title>
+    <link rel="stylesheet" href="{% static 'css/datamanage.css' %}">
+    {% if messages %}
+    {% for message in messages %}
+      <script>
+        alert("{{message}}")
+      </script>
+    {% endfor %}
+    {% endif %}
+</head>
+<body>
+         <!-- Contact-Table -->
+    <h2 class="table-heading">Contact Table</h2>
+
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Id</th>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Message</th>
+        <th>UPDATE</th>
+        <th>DELETE</th>
+    </tr>
+   
+    <tbody>
+        {% for c in contact %}
+      <tr>
+        <td>{{c.0}}</td>
+        <td>{{c.1}}</td>
+        <td>{{c.2}}</td>
+        <td>{{c.3}}</td>
+        <td><a href="{% url 'dataupdate' c.0 %}"><button class="btn update">Update</button></a></td>
+        <td><a href="{% url 'delete' c.0 %}"><button class="btn delete">Delete</button></a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

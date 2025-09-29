@@ -1,0 +1,43 @@
+{% load static %}
+{% include "header.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iphone</title>
+    <link rel="stylesheet" href="{% static 'css/iphone.css' %}">
+</head>
+<body>
+    <!--Text-section-->
+        <div class="phone-text">
+            <b style="color:black">All models.</b> <b style="color: #4E4B51">Take your pick.</b>
+        </div>
+        
+    <!--phone-section-->
+       
+        <div class="phone-section">
+       {% for c in iphone %}      
+            <div class="phone1 phon">
+                
+                <h2>{{c.2}}</h2>
+
+                <div class="image">
+                        <img class="image" src="{{c.8}}">
+                    
+                    <div class="detail">
+                        <span>{{c.2}} Ram-{{c.3}}<br>Storage-{{c.4}} Color-{{c.5}} <br><b>₹:{{c.6}}</b></span>
+                    </div>
+                </div>
+                
+                <div>
+                    <a href="{% url 'product' c.0 %}"><button class="buy-btn">Buy</button></a>    
+                </div>
+
+            </div>
+{% endfor %}            
+</div>
+
+{% include "footer.html" %}
+</body>
+</html>

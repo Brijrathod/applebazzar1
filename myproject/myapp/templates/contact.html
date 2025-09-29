@@ -1,0 +1,173 @@
+<!-- {% load static %}
+
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+
+    {% if messages %}
+    {% for message in messages %}
+        <script>
+            alert("{{message}}")
+        </script>
+    {% endfor %}
+    {% endif %}
+    
+</head>
+
+<body>
+            
+       
+        
+    <div class="container">
+
+        <!-- Left Side 
+        <div class="left-side">
+
+            <div class="loc-info">
+                <div>
+                    <img class="loc" src="{% static 'image/location.png' %}">
+                </div>
+
+                <div class="loc-p">
+                    <p>:518,Rhythm plaza,Amar Javan Circle,<br>
+                        Nikol,Ahmedabad,Gujrat - 362630</p>
+                </div>
+            </div>
+
+
+            <div class="phon-info">
+                <img class="phon" src="{% static 'image/phone.png' %}">
+                <span>:+91 9512422628</span>
+            </div>
+
+            <div class="clok-info">
+                <img class="clok" src="{% static 'image/clock.png' %}">
+                <span>:9Am To 10Pm</span>
+            </div>
+
+        </div>
+
+        <!-- Right Side 
+        <div class="right-side">
+            <h2>Contact Us</h2>
+            <form method="post">
+                {% csrf_token %}
+                <div class="form-group">
+                    <label for="username">Username :</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mnumber">Number :</label>
+                    <input type="number" id="mnumber" name="mnumber" placeholder="Enter your number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message :</label>
+                    <input type="text" id="message" name="message" placeholder="Enter your message" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+
+        </div>
+    </div>
+
+</body>
+</html> -->
+
+<!-- ............................................................ -->
+
+{% load static %}
+{% include "header.html" %}
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+
+    {% if messages %}
+    {% for message in messages %}
+        <script>
+            alert("{{message}}")
+        </script>
+    {% endfor %}
+    {% endif %}
+</head>
+
+<body>
+    <div class="contact-page">
+        <div class="container">
+
+            <!-- Left Side -->
+            <div class="left-side">
+
+                <div class="loc-info">
+                    <div>
+                        <img class="loc" src="{% static 'image/location.png' %}">
+                    </div>
+                    <div class="loc-p">
+                        <p>:518, Rhythm plaza, Amar Javan Circle,<br>
+                            Nikol, Ahmedabad, Gujarat - 362630
+                        </p>
+                    </div>
+                </div>
+
+                <div class="phon-info">
+                    <img class="phon" src="{% static 'image/phone.png' %}">
+                    <span>:+91 9512422628</span>
+                </div>
+
+                <div class="clok-info">
+                    <img class="clok" src="{% static 'image/clock.png' %}">
+                    <span>:9 AM To 10 PM</span>
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="right-side">
+                <h2>Contact Us</h2>
+                <form method="post">
+                    {% csrf_token %}
+                    <div class="form-group">
+                        <label for="username">Username :</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email :</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mnumber">Number :</label>
+                        <input type="number" id="mnumber" name="mnumber" placeholder="Enter your number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message :</label>
+                        <input type="text" id="message" name="message" placeholder="Enter your message" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+{% include "footer.html" %}
+</html>

@@ -1,0 +1,109 @@
+<!-- {% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="{% static 'css/signup.css' %}" />
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Left Side 
+    <div class="left-side">
+      <h1>Create New Account</h1>
+      <p>Applebazaar Shop</p>
+
+      <!-- login link 
+      <a href="{% url 'login' %}" class="login-btn">Login</a>
+    </div>
+
+    <!-- Right Side 
+    <div class="right-side">
+      <h2>Sign Up</h2>
+
+      <form method="post">
+        {% csrf_token %}
+        <div class="form-group">
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required />
+        </div>
+
+        
+
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required />
+        </div>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html> -->
+<!-- ................................................. -->
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="{% static 'css/signup.css' %}" />
+</head>
+<body>
+  {% include "header.html" %}
+
+  <div class="page-wrapper">
+    <div class="container">
+
+      <!-- Left Side -->
+      <div class="left-side">
+        <h1>Create New Account</h1>
+        <p>Applebazaar Shop</p>
+        <a href="{% url 'login' %}" class="login-btn">Login</a>
+      </div>
+
+      <!-- Right Side -->
+      <div class="right-side">
+        <h2>Sign Up</h2>
+
+        <form method="post">
+          {% csrf_token %}
+          <div class="form-group">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required />
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  {% include "footer.html" %}
+</body>
+</html>
+

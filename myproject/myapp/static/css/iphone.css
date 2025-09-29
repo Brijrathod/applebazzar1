@@ -1,0 +1,158 @@
+/* ---------- Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- Body ---------- */
+body {
+    font-family: 'Segoe UI', Bahnschrift, sans-serif;
+    background-color: whitesmoke;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    animation: fadeInBody 1s ease forwards;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+    50% { box-shadow: 0 0 20px rgba(30,144,255,0.8); }
+    100% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+}
+
+/* ---------- Phone Text ---------- */
+.phone-text {
+    font-size: 30px;
+    margin-top: 60px;
+    margin-left: 20px;
+    color: #4E4B51;
+    text-align: left;
+    opacity: 0;
+    animation: fadeInText 1s ease forwards 0.2s;
+}
+
+@keyframes fadeInText {
+    to { opacity: 1; }
+}
+
+/* ---------- Phone Section ---------- */
+.phone-section {
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+    margin: 60px 20px;
+    animation: fadeIn 1.8s ease-in-out;
+}
+
+/* ---------- Each Phone Box ---------- */
+.phon {
+    border-radius: 20px;
+    width: 300px;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    animation: scaleUp 1s ease-in-out;
+}
+
+
+
+/* ---------- Hover Effect ---------- */
+.phon:hover {
+   transform: translateY(-10px) scale(1.05);
+   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+   background: rgba(255,255,255,0.9);
+}
+
+.phon:hover .image img {
+    transform: scale(1.1) rotate(-2deg);
+}
+
+.phon:hover h2 {
+    color: #0071e3;
+    transition: color 0.3s ease;
+}
+
+/* ---------- Image ---------- */
+.image img {
+    width: 190px;
+    height: 230px;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+/* ---------- Product Details ---------- */
+.detail {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    animation: fadeIn 5s ease-in-out;
+}
+
+/* ---------- Buy Button ---------- */
+.buy-btn {
+    margin-top: 15px;
+    padding: 8px 18px;
+    font-size: 16px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1e90ff, #0071e3);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.buy-btn:hover {
+    background: linear-gradient(135deg, #0071e3, #1e90ff);
+    transform: scale(1.08);
+    animation: glow 1.5s infinite ease-in-out;
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+    50% { box-shadow: 0 0 20px rgba(30,144,255,0.8); }
+    100% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+}
+
+/* ---------- Headings ---------- */
+h3 {
+    font-size: 1em;
+    color: sienna;
+    margin: 0;
+}
+h2 {
+    font-size: 1.4em;
+    margin: 5px 0;
+    transition: color 0.3s ease;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .phon { width: 45%; }
+}
+
+@media (max-width: 768px) {
+    .phone-text {
+        font-size: 20px;
+        text-align: center;
+        margin: 30px 10px;
+    }
+    .phon { width: 90%; }
+    .buy-btn { width: 100%; }
+}

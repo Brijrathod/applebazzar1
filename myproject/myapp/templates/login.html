@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="{% static 'css/login.css' %}">
+  {% if messages %}
+    {% for message in messages %}
+      <script>
+        alert("{{ message }}");
+      </script>
+    {% endfor %}
+  {% endif %}
+</head>
+<body>
+
+  {% include "header.html" %}
+
+  <div class="login-page">
+    <div class="container">
+
+      <!-- Left Side -->
+      <div class="left-side">
+        <h1>Welcome</h1>
+        <p>Applebazaar Shop</p>
+
+        <!-- Sign Up link -->
+        <a href="{% url 'signup' %}" class="signup-btn">Sign Up</a>
+      </div>
+
+      <!-- Right Side -->
+      <div class="right-side">
+        <h2>Login</h2>
+        <form method="post">
+          {% csrf_token %}
+          <div class="form-group">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  {% include "footer.html" %}
+
+</body>
+</html>

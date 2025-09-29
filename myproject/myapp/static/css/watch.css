@@ -1,0 +1,129 @@
+/* General */
+body {
+  background: linear-gradient(135deg, #f9f9f9, #ececec);
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Bahnschrift, sans-serif;
+  animation: fadeIn 1s ease-in-out;
+  color: #30343F;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+    50% { box-shadow: 0 0 20px rgba(30,144,255,0.8); }
+    100% { box-shadow: 0 0 5px rgba(30,144,255,0.5); }
+}
+
+/* Heading */
+.phone-text {
+  font-size: 28px;
+  margin: 40px 20px 20px 20px;
+  text-align: left;
+}
+
+/* Section Container */
+.watch-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 100px;
+  margin: 60px 20px;
+  animation: fadeIn 1.8s ease-in-out;
+}
+
+/* Individual Watch Card */
+.watch-card {
+   border-radius: 20px;
+    width: 300px;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    animation: scaleUp 1s ease-in-out;
+}
+
+.watch-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  background: rgba(255,255,255,0.9)
+}
+
+/* Titles */
+.watch-card h3 {
+  color: sienna;
+  font-size: 1em;
+  margin-bottom: 4px;
+}
+
+.watch-card h2 {
+  font-size: 1.4em;
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+/* Image */
+.watch-card img {
+  width: 190px;
+  height: 230px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.watch-card:hover .image img {
+    transform: scale(1.1) rotate(-2deg);
+}
+/* Details */
+.detail {
+ margin-top: 12px;
+ font-size: 15px;
+ font-weight: 500;
+ animation: fadeIn 5s ease-in-out;
+}
+
+/* Buy Button */
+.buy-btn {
+    margin-top: 18px;
+    padding: 12px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #1e90ff, #0071e3);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.buy-btn:hover {
+   background: linear-gradient(135deg, #0071e3, #1e90ff);
+   transform: scale(1.08);
+   animation: glow 1.5s infinite ease-in-out;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .watch-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .phone-text {
+    font-size: 22px;
+  }
+  .watch-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+}

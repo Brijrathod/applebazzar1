@@ -1,0 +1,52 @@
+{% load static %}
+{% include "header.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+  <link rel="stylesheet" href="{% static 'css/about.css' %}" />
+</head>
+<body>
+
+  <section class="about-us">
+    <div class="inner-container">
+      <h1>About <span>AppleBazaar</span></h1>
+      <p class="subtitle">Trusted Apple Store for All Your Needs</p>
+
+      <div class="cards">
+        <div class="card">
+          <h2>Who We Are</h2>
+          <p>
+            AppleBazaar is your trusted destination for authentic Apple innovation—from iPhone to Watch—backed by unmatched service in India.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Our Mission</h2>
+          <p>
+            To deliver genuine Apple products with transparency and a customer-first approach across India.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Why Choose Us?</h2>
+          <p>
+            Fast delivery, verified sellers, affordable pricing and excellent support—that’s why India trusts us.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="bottom-section">
+        <h2>Our Promise</h2>
+        <p>
+          We believe in quality, trust, and a seamless experience. AppleBazaar is more than a store – it's your Apple partner.
+          Whether you're upgrading your iPhone or exploring the latest Apple Watch, we're here to help — always.
+        </p>
+      </div>
+
+    </div>
+  </section>
+{% include "footer.html" %}
+</body>
+</html>

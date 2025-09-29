@@ -1,0 +1,94 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add to Cart</title>
+  <link rel="stylesheet" }">
+</head>
+<body>
+
+  <section class="cart-section">
+    <h1>Your Cart</h1>
+
+    <div class="cart-card">
+      <div class="cart-info">
+        <h2>iPhone 14 Pro Max</h2>
+        <p>Storage: 256GB | Color: Deep Purple</p>
+        <p class="price">₹1,29,900</p>
+        <button class="remove-btn">Remove</button>
+      </div>
+
+      <div class="cart-actions">
+        <label>Qty:</label>
+        <select>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+        </select>
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html> -->
+
+<!-- ............................................................... -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add to Cart</title>
+  <link rel="stylesheet" href="{% static 'css/addcard.css' %}">
+  {% if messages %}
+  {% for message in messages %}
+    <script>
+        alert("{{message}}")
+    </script>
+  {% endfor %}
+  {% endif %}
+</head>
+<body>
+
+  {% include "header.html" %}
+
+  <section class="cart-section">
+    <h1>Your Cart</h1>
+    {% for c in item %}
+    <div class="cart-card">
+      <!-- Left side: info -->
+      <div class="cart-info">
+        <h2>{{c.2}} - {{c.3}}</h2>
+        <p>Ram: {{c.4}}GB | Storage: {{c.5}}GB</p>
+        <p class="price">Color: {{c.6}} | Price: ₹{{c.7}}</p>
+        <a href="{% url 'card_remove' c.0 %}"><button class="remove-btn">Remove</button></a>
+      </div>
+
+      <!-- Right side: image -->
+      <div class="cart-image">
+        <img src="{{c.8}} " alt="product">
+      </div>
+    </div>
+    
+
+    <!-- Total Section -->
+    <div class="cart-total">
+        <h3>Total: ₹ {{c.7}}</h3>
+    </div>
+  {% endfor %}  
+  </section>
+
+  <!-- Checkout button -->
+  <div class="checkout-container">
+    <a href="{% url 'checkout' %}"><button class="checkout-btn">Proceed to Checkout</button></a>
+  </div>
+
+  {% include "footer.html" %}
+
+</body>
+</html>
+

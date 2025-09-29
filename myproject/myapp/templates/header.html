@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applebazaar</title>
+  <link rel="stylesheet" href="{% static 'css/header.css' %}">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="main_logo">
+      <img class="mainlogo" src="{% static 'image/mainlogo.png' %}" alt="Logo" />
+      <p><strong>Applebazaar</strong></p>
+    </div>
+
+    <!-- Navigation menu -->
+    <nav class="nav-links" id="menu">
+      <a href="{% url 'index' %}" class="fade-menu {% if request.path == '/' %}active{% endif %}">Home</a>
+      <a href="{% url 'about' %}" class="fade-menu {% if request.path == '/about/' %}active{% endif %}">About</a>
+      <a href="{% url 'iphone' %}" class="fade-menu {% if request.path == '/iphone/' %}active{% endif %}">iPhone</a>
+      <a href="{% url 'watch' %}" class="fade-menu {% if request.path == '/watch/' %}active{% endif %}">Watch</a>
+      <a href="{% url 'contact' %}" class="fade-menu {% if request.path == '/contact/' %}active{% endif %}">Contact Us</a>
+      {% if request.session.username %}
+        <a href="{% url 'logout' %}" class="fade-menu">Logout</a>
+      {% endif %}
+    </nav>
+
+    <!-- Right side icons -->
+    <div class="right-icons">
+      <a href="{% url 'login' %}">
+        <img class="icon" src="{% static 'image/userlogo.png' %}" alt="User" />
+      </a>
+      {% if request.session.username %}
+        <a href="{% url 'card' %}">
+          <img class="icon" src="{% static 'image/addcard.png' %}" alt="Cart" />
+        </a>
+      {% endif %}
+      <span class="hamburger" onclick="toggleMenu()">&#9776;</span>
+  </div>
+  </header>
+
+  <!-- JavaScript fix -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      function toggleMenu() {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("open");
+      }
+      // make it global so onclick works
+      window.toggleMenu = toggleMenu;
+
+      // delay animations for menu links
+      const menuLinks = document.querySelectorAll(".fade-menu");
+      menuLinks.forEach((link, index) => {
+        link.style.animationDelay = `${0.4 + index * 0.2}s`;
+      });
+    });
+  </script>
+
+</body>
+</html>

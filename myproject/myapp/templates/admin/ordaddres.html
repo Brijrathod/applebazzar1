@@ -1,0 +1,51 @@
+{% load static %}
+{% include "admin/admin.html" %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactInfo</title>
+    <link rel="stylesheet" href="{% static 'css/ordaddres.css' %}">
+<!-- {% if messages %}
+{% for message in messages %}
+<script>
+  alert("{{message}}")
+</script>
+{% endfor %}
+{% endif %} -->
+  </head>
+<body>
+         <!-- Contact-Table -->
+    <h2 class="table-heading">Order-Address </h2>
+
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>NAME</th>
+        <th>MOBILE</th>
+        <th>CITY</th>
+        <th>STATE</th>
+        <th>DISTRICT</th>
+        <th>PIN-CODE</th>
+       </tr>
+   
+    <tbody>
+    
+    <tr>
+        <td>{{data.0}}</td>
+        <td>{{data.1}}</td>
+        <td>{{data.2}}</td>
+        <td>{{data.3}}</td>
+        <td>{{data.4}}</td>
+        <td>{{data.5}}</td>
+        <td>{{data.6}}</td>
+    </tr>
+    
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

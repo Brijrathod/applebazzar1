@@ -1,0 +1,107 @@
+/* Page setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Animation on load */
+.login-container {
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  width: 400px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(-40px);
+  animation: fadeSlideIn 1s ease forwards;
+}
+
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading */
+.login-container h2 {
+  margin-bottom: 25px;
+  color: #0d1321;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* Input fields */
+.input-box {
+  margin-bottom: 20px;
+  text-align: left;
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.input-box label {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #000;
+  font-weight: 600;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #0d1321;
+  background-color: #f9f9f9;
+  transition: border 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.input-box input:focus {
+  border: 2px solid #0d1321;
+  box-shadow: 0 0 8px rgba(13, 19, 33, 0.4);
+  outline: none;
+  background: #fff;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #0d1321;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+button:hover {
+  background: #333;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(13, 19, 33, 0.4);
+}
+
+/* Fade effect */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Delay Classes */
+.delay1 { animation-delay: 0.6s; }
+.delay2 { animation-delay: 1s; }
+.delay3 { animation-delay: 1.4s; }

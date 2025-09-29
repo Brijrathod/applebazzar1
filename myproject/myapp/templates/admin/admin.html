@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="{% static 'css/admin.css' %}">
+
+    {% if messages %}
+    {% for message in messages %}
+        <script>
+            alert("{{message}}")
+        </script>
+    {% endfor %}
+    {% endif %}
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Admin Panel</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-manu">
+        <div class="manu {% if request.resolver_match.url_name == 'adminchange' %}active{% endif %}">
+            <a href="{% url 'adminchange' %}"><b>Admin</b></a>
+        </div>
+        <div class="manu {% if request.resolver_match.url_name == 'addproduct' %}active{% endif %}">
+            <a href="{% url 'addproduct' %}"><b>Add Product</b></a>
+        </div>
+        <div class="manu {% if request.resolver_match.url_name == 'productinfo' %}active{% endif %}">
+            <a href="{% url 'productinfo' %}"><b>Product Info</b></a>
+        </div>
+        <div class="manu {% if request.resolver_match.url_name == 'contactinfo' %}active{% endif %}">
+            <a href="{% url 'contactinfo' %}"><b>Contact Info</b></a>
+        </div>
+        <div class="manu {% if request.resolver_match.url_name == 'order' %}active{% endif %}">
+            <a href="{% url 'order' %}"><b>View Order</b></a>
+        </div>
+        <div class="manu">
+            <a href="{% url 'adminlogout' %}"><b>Logout</b></a>
+        </div>
+    </nav>
+</body>
+</html>

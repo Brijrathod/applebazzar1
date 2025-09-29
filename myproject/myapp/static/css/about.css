@@ -1,0 +1,261 @@
+/* * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Bahnschrift ;
+  background: whitesmoke;
+  line-height: 1.6;
+}
+
+.about-us {
+  width: 100%;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to bottom, #f5faff, #ffffff);
+}
+
+.inner-container {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+}
+
+.inner-container h1 {
+  font-size: 3em;
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+.inner-container h1 span {
+  color: #ff6347;
+}
+
+.subtitle {
+  font-size: 1.4em;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  flex: 1;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+  color: #1e90ff;
+  font-size: 1.6em;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 1.1em;
+  color: #333;
+}
+
+/* Bottom Section 
+.bottom-section {
+  background-color: #e8f0ff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.bottom-section h2 {
+  font-size: 2em;
+  color: #1e90ff;
+  margin-bottom: 20px;
+}
+
+.bottom-section p {
+  font-size: 1.2em;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* ✅ Responsive 
+@media (max-width: 900px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .inner-container h1 {
+    font-size: 2.5em;
+  }
+
+  .subtitle {
+    font-size: 1.2em;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+} */
+
+/* ................................................................. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Bahnschrift;
+  background: whitesmoke;
+  line-height: 1.6;
+  opacity: 0;
+  animation: fadeInPage 1s ease-in forwards;
+}
+
+@keyframes fadeInPage {
+  to { opacity: 1; }
+}
+
+.about-us {
+  width: 100%;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to bottom, #f5faff, #ffffff);
+}
+
+.inner-container {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+}
+
+.inner-container h1 {
+  font-size: 3em;
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+.inner-container h1 span {
+  color: #ff6347;
+}
+
+.subtitle {
+  font-size: 1.4em;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+/* Card fade-in + index style hover */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  flex: 1;
+  min-height: 240px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  animation: fadeUp 0.9s ease forwards;
+  transition: all 0.4s ease;
+}
+
+.card:nth-child(1) { animation-delay: 0.4s; }
+.card:nth-child(2) { animation-delay: 0.7s; }
+.card:nth-child(3) { animation-delay: 1s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card:hover {
+  transform: scale(1.06) translateY(-8px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  color: #1e90ff;
+  font-size: 1.6em;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 1.1em;
+  color: #333;
+}
+
+/* Bottom Section with index-style hover */
+.bottom-section {
+  background-color: #e8f0ff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  animation: fadeUp 0.9s ease forwards;
+  animation-delay: 1.3s;
+  transition: all 0.4s ease;
+}
+
+.bottom-section:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
+}
+
+.bottom-section h2 {
+  font-size: 2em;
+  color: #1e90ff;
+  margin-bottom: 20px;
+}
+
+.bottom-section p {
+  font-size: 1.2em;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* ✅ Responsive */
+@media (max-width: 900px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .inner-container h1 {
+    font-size: 2.5em;
+  }
+
+  .subtitle {
+    font-size: 1.2em;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+}
+

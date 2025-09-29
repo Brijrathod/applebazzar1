@@ -1,0 +1,75 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>iPhone-Update</title>
+
+  <link rel="stylesheet" href="{% static 'css/updateproduct.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Update-Iphone</h1>
+
+    <form method="post" enctype="multipart/form-data">
+      {% csrf_token %}
+      
+      <div class="form-group">
+        <label for="id">ID</label>
+        <input type="text" id="id" name="id" value="{{uppro.0}}">
+      </div>
+
+      <div class="form-group">
+        <label for="product-type">Product Type</label>
+        <input type="text" id="ptype" name="ptype" value="{{uppro.1}}">
+      </div>
+
+      <div class="form-group">
+        <label for="product-name">Product Name</label>
+        <input type="text" id="pname" name="pname" placeholder="e.g. iPhone 15 Pro" value="{{uppro.2}}" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="ram-size">RAM Size</label>
+          <input type="text" id="ram-size" name="ram-size" value="{{uppro.3}}" placeholder="e.g. 8GB" required>
+        </div>
+        <div class="form-group">
+          <label for="storage">Storage</label>
+          <input type="text" id="storage" name="storage" value="{{uppro.4}}" placeholder="e.g. 256GB" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="color">Color</label>
+          <input type="text" id="color" name="color" value="{{uppro.5}}" placeholder="e.g. Space Black" required>
+        </div>
+        <div class="form-group">
+          <label for="price">Price (₹)</label>
+          <input type="text" id="price" name="price" value="{{uppro.6}}" placeholder="e.g. 129999" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" name="quantity" value="{{uppro.7}}" placeholder="Enter Quantity" required>
+      </div>
+
+      <div class="form-group">
+        <label>Current Image</label>
+        <img src="{{uppro.8}}" width="50px" height="50px">
+        <label for="image">Upload New Image</label>
+        <input type="file" id="image" name="image" accept="image/*">
+      </div>
+
+      <div class="form-buttons">
+        <a><button type="submit" class="btn">Update</button></a>
+        <a href="{% url 'productinfo' %}"><button type="button" class="btn btn-secondary">Back</button></a>
+      </div>
+
+    </form>
+  </div>
+</body>
+</html>

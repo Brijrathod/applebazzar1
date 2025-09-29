@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPhone 15 Details</title>
+  <link rel="stylesheet" href="{% static 'css/product.css' %}">
+</head>
+<body>
+
+  {% include "header.html" %}
+
+  <div class="page-container">
+    <div class="product-card">
+    
+      <h1 class="product-title">{{pro.2}}</h1>
+
+      <div class="product-image-box">
+        <img src="{{ pro.8 }}" alt="iPhone 15" class="product-image">
+      </div>
+
+      <div class="product-info-grid">
+        <div class="info-block">
+          <p><strong>RAM:</strong>{{pro.3}}</p>
+          <p><strong>Storage:</strong>{{pro.4}}</p>
+        </div>
+        <div class="info-block">
+          <p><strong>Color:</strong>{{pro.5}}</p>
+          <p class="price"><strong>Price:</strong>{{pro.6}}</p>
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <a href="{% url 'addcard' pro.0 %}"><button class="btn add-btn">Add to Cart</button></a>
+        <a href="{% url 'index' %}" class="btn back-btn">Back</a>
+      </div>
+    
+    </div>
+  </div>
+
+  {% include "footer.html" %}
+
+</body>
+</html>
