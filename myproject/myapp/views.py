@@ -179,14 +179,14 @@ def product(request,id):
 def iphone(request):
     with connection.cursor() as cursor:
         cat="iphone"
-        query="select * from product where ptype=%s"
+        query="select * from product where ptype=%s ORDER BY id DESC"
         cursor.execute(query,[cat])
         row=cursor.fetchall()
     return render(request,"iphone.html", {'iphone':row})
 def watch(request):
     with connection.cursor() as cursor:
         cat="watch"
-        query="select * from product where ptype=%s"
+        query="select * from product where ptype=%s ORDER BY id DESC"
         cursor.execute(query,[cat])
         row=cursor.fetchall()
     return render(request,"watch.html", {'watch':row})
